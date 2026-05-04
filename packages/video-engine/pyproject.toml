@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "claude-video-engine"
+version = "1.0.0"
+description = "Python video processing engine for Claude Video Editor"
+requires-python = ">=3.11"
+dependencies = [
+    "moviepy>=2.0",
+    "Pillow>=10.0",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+captions = ["whisper-timestamped>=1.14"]
+ai-transitions = ["replicate>=0.25"]
+all = ["whisper-timestamped>=1.14", "replicate>=0.25"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,13 @@
+{
+  "name": "claude-video-editor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered video editor as an MCP server for Claude Code",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "npm run build -w packages/mcp-server",
+    "dev": "npm run dev -w packages/mcp-server",
+    "start": "npm run start -w packages/mcp-server"
+  },
+  "license": "MIT"
+}
